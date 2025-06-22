@@ -63,11 +63,17 @@ async function testEndpoint(
   }
 
   try {
-    const endpoint = registry.buildEndpoint({
+    const baseConfig = {
       networkId,
       providerId,
       apiKey,
-    });
+    };
+    // QuickNode requires an endpoint to be provided
+    const config =
+      providerId === "quicknode"
+        ? { ...baseConfig, endpoint: process.env.QUICKNODE_ENDPOINT }
+        : baseConfig;
+    const endpoint = registry.buildEndpoint(config);
 
     const rpcMethod = getRpcMethod(networkId);
 
