@@ -23,24 +23,148 @@ interface TestResult {
 }
 
 // Helper function to get network-specific RPC method and parameters
-function getRpcMethod(networkId: NetworkId): { method: string; params: any[] } {
+function getRpcMethod(networkId: NetworkId): {
+  method: "GET" | "POST";
+  path?: string;
+  body?: string;
+} {
   switch (networkId) {
-    case "starknet-mainnet":
-    case "starknet-sepolia":
-      return { method: "starknet_blockNumber", params: [] };
-
-    case "solana-mainnet":
-    case "solana-devnet":
-    case "solana-testnet":
-      return { method: "getSlot", params: [] };
+    case "aptos-mainnet":
+    case "aptos-testnet":
+      return {
+        method: "GET",
+        path: "/v1",
+      };
 
     case "bitcoin-mainnet":
     case "bitcoin-testnet":
     case "bitcoin-signet":
-      return { method: "getblockcount", params: [] };
+      return {
+        method: "POST",
+        body: JSON.stringify({
+          jsonrpc: "2.0",
+          id: 1,
+          method: "getblockcount",
+          params: [],
+        }),
+      };
+
+    case "cosmos-mainnet":
+      return {
+        method: "GET",
+        path: "/block?height=20431584",
+      };
+
+    case "celestia-mainnet":
+      return {
+        method: "POST",
+        body: JSON.stringify({
+          jsonrpc: "2.0",
+          id: 1,
+          method: "header.SyncState",
+          params: [],
+        }),
+      };
+
+    case "fuel-mainnet":
+    case "fuel-sepolia":
+      return {
+        method: "POST",
+        body: JSON.stringify({
+          jsonrpc: "2.0",
+          id: 1,
+          query: "{ nodeInfo { nodeVersion } }",
+        }),
+      };
+
+    case "near-mainnet":
+    case "near-testnet":
+      return {
+        method: "POST",
+        body: JSON.stringify({
+          jsonrpc: "2.0",
+          id: 1,
+          method: "network_info",
+          params: [],
+        }),
+      };
+
+    case "solana-mainnet":
+    case "solana-devnet":
+    case "solana-testnet":
+      return {
+        method: "POST",
+        body: JSON.stringify({
+          jsonrpc: "2.0",
+          id: 1,
+          method: "getSlot",
+          params: [],
+        }),
+      };
+
+    case "stacks-mainnet":
+    case "stacks-testnet":
+      return {
+        method: "GET",
+        path: "/extended",
+      };
+
+    case "starknet-mainnet":
+    case "starknet-sepolia":
+      return {
+        method: "POST",
+        body: JSON.stringify({
+          jsonrpc: "2.0",
+          id: 1,
+          method: "starknet_blockNumber",
+          params: [],
+        }),
+      };
+
+    case "stellar-mainnet":
+    case "stellar-testnet":
+      return {
+        method: "POST",
+        body: JSON.stringify({
+          jsonrpc: "2.0",
+          id: 1,
+          method: "getNetwork",
+        }),
+      };
+
+    case "sui-mainnet":
+    case "sui-testnet":
+      return {
+        method: "POST",
+        body: JSON.stringify({
+          jsonrpc: "2.0",
+          id: 1,
+          method: "sui_getLatestCheckpointSequenceNumber",
+          params: [],
+        }),
+      };
+
+    case "ton-mainnet":
+      return {
+        method: "POST",
+        body: JSON.stringify({
+          jsonrpc: "2.0",
+          id: 1,
+          method: "getMasterchainInfo",
+          params: [],
+        }),
+      };
 
     default:
-      return { method: "eth_blockNumber", params: [] };
+      return {
+        method: "POST",
+        body: JSON.stringify({
+          jsonrpc: "2.0",
+          id: 1,
+          method: "eth_blockNumber",
+          params: [],
+        }),
+      };
   }
 }
 
@@ -73,21 +197,17 @@ async function testEndpoint(
       providerId === "quicknode"
         ? { ...baseConfig, endpoint: process.env.QUICKNODE_ENDPOINT }
         : baseConfig;
-    const endpoint = registry.buildEndpoint(config);
+    const baseEndpoint = registry.buildEndpoint(config);
 
-    const rpcMethod = getRpcMethod(networkId);
+    const { method: httpMethod, body, path } = getRpcMethod(networkId);
+    const endpoint = path ? `${baseEndpoint}${path}` : baseEndpoint;
 
     const response = await fetch(endpoint, {
-      method: "POST",
+      method: httpMethod,
       headers: {
         "Content-Type": "application/json",
       },
-      body: JSON.stringify({
-        jsonrpc: "2.0",
-        method: rpcMethod.method,
-        params: rpcMethod.params,
-        id: 1,
-      }),
+      body,
     });
 
     const responseTime = Date.now() - startTime;
