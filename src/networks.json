@@ -349,20 +349,6 @@
       "isTestnet": true
     },
     {
-      "id": "geist-mainnet",
-      "name": "Geist",
-      "logo": "https://static.alchemyapi.io/images/emblems/geist-mainnet.svg",
-      "chainId": 63157,
-      "isTestnet": false
-    },
-    {
-      "id": "geist-polter",
-      "name": "Geist Polter",
-      "logo": "https://static.alchemyapi.io/images/emblems/geist-testnet.svg",
-      "chainId": 631571,
-      "isTestnet": true
-    },
-    {
       "id": "gnosis-mainnet",
       "name": "Gnosis",
       "logo": "https://static.alchemyapi.io/images/emblems/gnosis-mainnet.svg",
