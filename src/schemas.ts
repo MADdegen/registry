@@ -65,6 +65,7 @@ export const NetworkIdSchema = union([
   literal("geist-polter"),
   literal("gnosis-chiado"),
   literal("gnosis-mainnet"),
+  literal("hyperliquid-mainnet"),
   literal("immutable-zkevm-mainnet"),
   literal("immutable-zkevm-testnet"),
   literal("ink-mainnet"),
