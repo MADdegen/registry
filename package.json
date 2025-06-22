@@ -16,7 +16,7 @@
     "networks",
     "registry"
   ],
-  "author": "",
+  "author": "Bastien Codes",
   "license": "MIT",
   "devDependencies": {
     "typescript": "^5.0.0",
