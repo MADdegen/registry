@@ -132,6 +132,12 @@
       "isTestnet": true
     },
     {
+      "id": "bitcoin-signet",
+      "name": "Bitcoin Signet",
+      "logo": "https://cryptologos.cc/logos/bitcoin-btc-logo.svg",
+      "isTestnet": true
+    },
+    {
       "id": "blast-mainnet",
       "name": "Blast",
       "logo": "https://static.alchemyapi.io/images/emblems/blast-mainnet.svg",
@@ -692,9 +698,16 @@
       "isTestnet": true
     },
     {
-      "id": "settius-sepolia",
-      "name": "Settius Sepolia",
-      "logo": "https://static.alchemyapi.io/images/emblems/settius-testnet.svg",
+      "id": "settlus-mainnet",
+      "name": "Settlus Mainnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/settlus-mainnet.svg",
+      "chainId": 5373,
+      "isTestnet": false
+    },
+    {
+      "id": "settlus-sepolia",
+      "name": "Settlus Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/settlus-testnet.svg",
       "chainId": 5373,
       "isTestnet": true
     },
@@ -868,6 +881,66 @@
       "name": "Zircuit Garfield Testnet",
       "logo": "https://storage.googleapis.com/tenderly-public-assets/networks/48898.svg",
       "chainId": 48898,
+      "isTestnet": true
+    },
+    {
+      "id": "anime-mainnet",
+      "name": "Anime",
+      "logo": "https://static.alchemyapi.io/images/emblems/anime-mainnet.svg",
+      "isTestnet": false
+    },
+    {
+      "id": "anime-sepolia",
+      "name": "Anime Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/anime-sepolia.svg",
+      "isTestnet": true
+    },
+    {
+      "id": "chiliz-mainnet",
+      "name": "Chiliz",
+      "logo": "https://static.alchemyapi.io/images/emblems/chiliz-mainnet.svg",
+      "isTestnet": false
+    },
+    {
+      "id": "gensyn-testnet",
+      "name": "Gensyn Testnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/gensyn-testnet.svg",
+      "isTestnet": true
+    },
+    {
+      "id": "rise-testnet",
+      "name": "Rise Testnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/rise-testnet.svg",
+      "isTestnet": true
+    },
+    {
+      "id": "story-aeneid",
+      "name": "Story Aeneid",
+      "logo": "https://static.alchemyapi.io/images/emblems/story-aeneid.svg",
+      "isTestnet": true
+    },
+    {
+      "id": "story-mainnet",
+      "name": "Story",
+      "logo": "https://static.alchemyapi.io/images/emblems/story-mainnet.svg",
+      "isTestnet": false
+    },
+    {
+      "id": "superseed-mainnet",
+      "name": "Superseed",
+      "logo": "https://static.alchemyapi.io/images/emblems/superseed-mainnet.svg",
+      "isTestnet": false
+    },
+    {
+      "id": "superseed-sepolia",
+      "name": "Superseed Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/superseed-sepolia.svg",
+      "isTestnet": true
+    },
+    {
+      "id": "tea-sepolia",
+      "name": "Tea Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/tea-sepolia.svg",
       "isTestnet": true
     }
   ]
