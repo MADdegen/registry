@@ -24,31 +24,24 @@ interface TestResult {
 
 // Helper function to get network-specific RPC method and parameters
 function getRpcMethod(networkId: NetworkId): { method: string; params: any[] } {
-  // StarkNet networks
-  if (networkId === "starknet-mainnet" || networkId === "starknet-sepolia") {
-    return {
-      method: "starknet_blockNumber",
-      params: [],
-    };
-  }
+  switch (networkId) {
+    case "starknet-mainnet":
+    case "starknet-sepolia":
+      return { method: "starknet_blockNumber", params: [] };
 
-  // Solana networks
-  if (
-    networkId === "solana-mainnet" ||
-    networkId === "solana-devnet" ||
-    networkId === "solana-testnet"
-  ) {
-    return {
-      method: "getSlot",
-      params: [],
-    };
-  }
+    case "solana-mainnet":
+    case "solana-devnet":
+    case "solana-testnet":
+      return { method: "getSlot", params: [] };
 
-  // Default to eth_blockNumber for all other networks
-  return {
-    method: "eth_blockNumber",
-    params: [],
-  };
+    case "bitcoin-mainnet":
+    case "bitcoin-testnet":
+    case "bitcoin-signet":
+      return { method: "getblockcount", params: [] };
+
+    default:
+      return { method: "eth_blockNumber", params: [] };
+  }
 }
 
 async function testEndpoint(
@@ -122,7 +115,7 @@ async function testEndpoint(
       providerId,
       endpoint,
       success: true,
-      blockNumber: data.result,
+      blockNumber: String(data.result),
       responseTime,
     };
   } catch (error) {
@@ -150,7 +143,7 @@ async function testAllEndpoints() {
   for (const provider of providers) {
     const providerId = provider.id;
     const apiKey = API_KEYS[providerId];
-    console.log(apiKey);
+
     // Skip provider if no API key is provided
     if (!apiKey) {
       console.log(
@@ -164,9 +157,6 @@ async function testAllEndpoints() {
     for (const networkId of provider.networks) {
       const network = registry.getNetworkById(networkId);
       if (!network) continue;
-
-      // Skip testnets for this test (optional - you can remove this filter)
-      if (network.isTestnet) continue;
 
       console.log(`  Testing ${network.name} (${networkId})...`);
 
