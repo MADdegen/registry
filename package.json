@@ -1,0 +1,33 @@
+{
+  "name": "@bastiencodes/registry",
+  "version": "1.0.0",
+  "description": "A registry of blockchain providers and networks with programmatic access",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "bun build src/index.ts --outdir dist --target node",
+    "dev": "bun --watch src/index.ts",
+    "test": "bun test",
+    "test-endpoints": "bun run tests/test-endpoints.ts"
+  },
+  "keywords": [
+    "blockchain",
+    "providers",
+    "networks",
+    "registry"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  },
+  "files": [
+    "dist",
+    "src/providers",
+    "src/networks.json"
+  ],
+  "dependencies": {
+    "valibot": "1.1.0"
+  }
+}

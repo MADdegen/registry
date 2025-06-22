@@ -1,0 +1,881 @@
+{
+  "networks": [
+    {
+      "id": "abstract-mainnet",
+      "name": "Abstract",
+      "logo": "https://static.alchemyapi.io/images/emblems/abstract-mainnet.svg",
+      "chainId": 2741,
+      "isTestnet": false
+    },
+    {
+      "id": "abstract-testnet",
+      "name": "Abstract Testnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/abstract-testnet.svg",
+      "chainId": 11124,
+      "isTestnet": true
+    },
+    {
+      "id": "apechain-mainnet",
+      "name": "ApeChain",
+      "logo": "https://static.alchemyapi.io/images/emblems/apechain-mainnet.svg",
+      "chainId": 33139,
+      "isTestnet": false
+    },
+    {
+      "id": "apechain-curtis",
+      "name": "ApeChain Curtis",
+      "logo": "https://static.alchemyapi.io/images/emblems/apechain-testnet.svg",
+      "chainId": 33111,
+      "isTestnet": true
+    },
+    {
+      "id": "arbitrum-mainnet",
+      "name": "Arbitrum One",
+      "logo": "https://static.alchemyapi.io/images/emblems/arb-mainnet.svg",
+      "chainId": 42161,
+      "isTestnet": false
+    },
+    {
+      "id": "arbitrum-sepolia",
+      "name": "Arbitrum Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/arb-testnet.svg",
+      "chainId": 421614,
+      "isTestnet": true
+    },
+    {
+      "id": "arbitrum-nova-mainnet",
+      "name": "Arbitrum Nova",
+      "logo": "https://static.alchemyapi.io/images/emblems/arbnova-mainnet.svg",
+      "chainId": 42170,
+      "isTestnet": false
+    },
+    {
+      "id": "astar-mainnet",
+      "name": "Astar",
+      "logo": "https://static.alchemyapi.io/images/emblems/astar-mainnet.svg",
+      "chainId": 592,
+      "isTestnet": false
+    },
+    {
+      "id": "avalanche-mainnet",
+      "name": "Avalanche",
+      "logo": "https://static.alchemyapi.io/images/emblems/avax-mainnet.svg",
+      "chainId": 43114,
+      "isTestnet": false
+    },
+    {
+      "id": "avalanche-fuji",
+      "name": "Avalanche Fuji",
+      "logo": "https://static.alchemyapi.io/images/emblems/avax-testnet.svg",
+      "chainId": 43113,
+      "isTestnet": true
+    },
+    {
+      "id": "b3-mainnet",
+      "name": "B3",
+      "logo": "https://cryptologos.cc/logos/b3-logo.svg",
+      "chainId": 8333,
+      "isTestnet": false
+    },
+    {
+      "id": "b3-sepolia",
+      "name": "B3 Sepolia",
+      "logo": "https://cryptologos.cc/logos/b3-logo.svg",
+      "chainId": 1993,
+      "isTestnet": true
+    },
+    {
+      "id": "base-mainnet",
+      "name": "Base",
+      "logo": "https://static.alchemyapi.io/images/emblems/base-mainnet.svg",
+      "chainId": 8453,
+      "isTestnet": false
+    },
+    {
+      "id": "base-sepolia",
+      "name": "Base Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/base-testnet.svg",
+      "chainId": 84532,
+      "isTestnet": true
+    },
+    {
+      "id": "berachain-mainnet",
+      "name": "Berachain",
+      "logo": "https://static.alchemyapi.io/images/emblems/berachain-mainnet.svg",
+      "chainId": 80094,
+      "isTestnet": false
+    },
+    {
+      "id": "berachain-bartio",
+      "name": "Berachain bArtio",
+      "logo": "https://static.alchemyapi.io/images/emblems/berachain-testnet.svg",
+      "chainId": 80084,
+      "isTestnet": true
+    },
+    {
+      "id": "berachain-bepolia",
+      "name": "Berachain Bepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/berachain-testnet.svg",
+      "chainId": 80069,
+      "isTestnet": true
+    },
+    {
+      "id": "bitcoin-mainnet",
+      "name": "Bitcoin",
+      "logo": "https://cryptologos.cc/logos/bitcoin-btc-logo.svg",
+      "isTestnet": false
+    },
+    {
+      "id": "bitcoin-testnet",
+      "name": "Bitcoin Testnet",
+      "logo": "https://cryptologos.cc/logos/bitcoin-btc-logo.svg",
+      "isTestnet": true
+    },
+    {
+      "id": "blast-mainnet",
+      "name": "Blast",
+      "logo": "https://static.alchemyapi.io/images/emblems/blast-mainnet.svg",
+      "chainId": 81457,
+      "isTestnet": false
+    },
+    {
+      "id": "blast-sepolia",
+      "name": "Blast Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/blast-testnet.svg",
+      "chainId": 168587773,
+      "isTestnet": true
+    },
+    {
+      "id": "bob-mainnet",
+      "name": "BOB",
+      "logo": "https://static.alchemyapi.io/images/emblems/bob-mainnet.svg",
+      "chainId": 60808,
+      "isTestnet": false
+    },
+    {
+      "id": "bob-sepolia",
+      "name": "BOB Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/bob-testnet.svg",
+      "chainId": 808813,
+      "isTestnet": true
+    },
+    {
+      "id": "boba-mainnet",
+      "name": "Boba Ethereum",
+      "logo": "https://storage.googleapis.com/tenderly-public-assets/networks/288.svg",
+      "chainId": 288,
+      "isTestnet": false
+    },
+    {
+      "id": "boba-sepolia",
+      "name": "Boba Sepolia",
+      "logo": "https://storage.googleapis.com/tenderly-public-assets/networks/28882.svg",
+      "chainId": 28882,
+      "isTestnet": true
+    },
+    {
+      "id": "boba-bnb-mainnet",
+      "name": "Boba BNB",
+      "logo": "https://storage.googleapis.com/tenderly-public-assets/networks/56288.svg",
+      "chainId": 56288,
+      "isTestnet": false
+    },
+    {
+      "id": "boba-bnb-testnet",
+      "name": "Boba BNB Testnet",
+      "logo": "https://storage.googleapis.com/tenderly-public-assets/networks/9728.svg",
+      "chainId": 9728,
+      "isTestnet": true
+    },
+    {
+      "id": "bsc-mainnet",
+      "name": "BNB Smart Chain",
+      "logo": "https://static.alchemyapi.io/images/emblems/bnb-mainnet.svg",
+      "chainId": 56,
+      "isTestnet": false
+    },
+    {
+      "id": "bsc-testnet",
+      "name": "BNB Smart Chain Testnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/bnb-testnet.svg",
+      "chainId": 97,
+      "isTestnet": true
+    },
+    {
+      "id": "celo-mainnet",
+      "name": "Celo",
+      "logo": "https://static.alchemyapi.io/images/emblems/celo-mainnet.svg",
+      "chainId": 42220,
+      "isTestnet": false
+    },
+    {
+      "id": "celo-alfajores",
+      "name": "Celo Alfajores",
+      "logo": "https://static.alchemyapi.io/images/emblems/celo-testnet.svg",
+      "chainId": 44787,
+      "isTestnet": true
+    },
+    {
+      "id": "concrete-mainnet",
+      "name": "Concrete",
+      "logo": "https://cryptologos.cc/logos/concrete-logo.svg",
+      "chainId": 12739,
+      "isTestnet": false
+    },
+    {
+      "id": "concrete-testnet",
+      "name": "Concrete Testnet",
+      "logo": "https://cryptologos.cc/logos/concrete-logo.svg",
+      "chainId": 18291,
+      "isTestnet": true
+    },
+    {
+      "id": "corn-mainnet",
+      "name": "Corn",
+      "logo": "https://cryptologos.cc/logos/corn-logo.svg",
+      "chainId": 21000000,
+      "isTestnet": false
+    },
+    {
+      "id": "corn-testnet",
+      "name": "Corn Testnet",
+      "logo": "https://cryptologos.cc/logos/corn-logo.svg",
+      "chainId": 21000001,
+      "isTestnet": true
+    },
+    {
+      "id": "crossfi-mainnet",
+      "name": "CrossFi",
+      "logo": "https://static.alchemyapi.io/images/emblems/crossfi-mainnet.svg",
+      "chainId": 4158,
+      "isTestnet": false
+    },
+    {
+      "id": "crossfi-testnet",
+      "name": "CrossFi Testnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/crossfi-testnet.svg",
+      "chainId": 4157,
+      "isTestnet": true
+    },
+    {
+      "id": "degen-mainnet",
+      "name": "Degen",
+      "logo": "https://static.alchemyapi.io/images/emblems/degen-mainnet.svg",
+      "chainId": 666666666,
+      "isTestnet": false
+    },
+    {
+      "id": "degen-sepolia",
+      "name": "Degen Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/degen-testnet.svg",
+      "chainId": 6666666661,
+      "isTestnet": true
+    },
+    {
+      "id": "ethereum-mainnet",
+      "name": "Ethereum",
+      "logo": "https://static.alchemyapi.io/images/emblems/eth-mainnet.svg",
+      "chainId": 1,
+      "isTestnet": false
+    },
+    {
+      "id": "ethereum-holesky",
+      "name": "Ethereum Holesky",
+      "logo": "https://static.alchemyapi.io/images/emblems/eth-testnet.svg",
+      "chainId": 17000,
+      "isTestnet": true
+    },
+    {
+      "id": "ethereum-hoodi",
+      "name": "Ethereum Hoodi",
+      "logo": "https://static.alchemyapi.io/images/emblems/eth-testnet.svg",
+      "chainId": 560048,
+      "isTestnet": true
+    },
+    {
+      "id": "ethereum-sepolia",
+      "name": "Ethereum Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/eth-testnet.svg",
+      "chainId": 11155111,
+      "isTestnet": true
+    },
+    {
+      "id": "fantom-mainnet",
+      "name": "Fantom",
+      "logo": "https://static.alchemyapi.io/images/emblems/fantom-mainnet.svg",
+      "chainId": 250,
+      "isTestnet": false
+    },
+    {
+      "id": "fantom-testnet",
+      "name": "Fantom Testnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/fantom-testnet.svg",
+      "chainId": 4002,
+      "isTestnet": true
+    },
+    {
+      "id": "flare-mainnet",
+      "name": "Flare",
+      "logo": "https://cryptologos.cc/logos/flare-logo.svg",
+      "chainId": 14,
+      "isTestnet": false
+    },
+    {
+      "id": "flow-evm-mainnet",
+      "name": "Flow EVM",
+      "logo": "https://static.alchemyapi.io/images/emblems/flow-mainnet.svg",
+      "chainId": 747,
+      "isTestnet": false
+    },
+    {
+      "id": "flow-evm-testnet",
+      "name": "Flow EVM Testnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/flow-testnet.svg",
+      "chainId": 545,
+      "isTestnet": true
+    },
+    {
+      "id": "frax-mainnet",
+      "name": "Frax",
+      "logo": "https://static.alchemyapi.io/images/emblems/frax-mainnet.svg",
+      "chainId": 252,
+      "isTestnet": false
+    },
+    {
+      "id": "frax-sepolia",
+      "name": "Frax Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/frax-testnet.svg",
+      "chainId": 2522,
+      "isTestnet": true
+    },
+    {
+      "id": "geist-mainnet",
+      "name": "Geist",
+      "logo": "https://static.alchemyapi.io/images/emblems/geist-mainnet.svg",
+      "chainId": 63157,
+      "isTestnet": false
+    },
+    {
+      "id": "geist-polter",
+      "name": "Geist Polter",
+      "logo": "https://static.alchemyapi.io/images/emblems/geist-testnet.svg",
+      "chainId": 631571,
+      "isTestnet": true
+    },
+    {
+      "id": "gnosis-mainnet",
+      "name": "Gnosis",
+      "logo": "https://static.alchemyapi.io/images/emblems/gnosis-mainnet.svg",
+      "chainId": 100,
+      "isTestnet": false
+    },
+    {
+      "id": "gnosis-chiado",
+      "name": "Gnosis Chiado",
+      "logo": "https://static.alchemyapi.io/images/emblems/gnosis-testnet.svg",
+      "chainId": 10200,
+      "isTestnet": true
+    },
+    {
+      "id": "immutable-zkevm-mainnet",
+      "name": "Immutable zkEVM",
+      "logo": "https://cryptologos.cc/logos/immutable-imx-logo.svg",
+      "chainId": 0,
+      "isTestnet": false
+    },
+    {
+      "id": "immutable-zkevm-testnet",
+      "name": "Immutable zkEVM Testnet",
+      "logo": "https://cryptologos.cc/logos/immutable-imx-logo.svg",
+      "chainId": 0,
+      "isTestnet": true
+    },
+    {
+      "id": "ink-mainnet",
+      "name": "Ink",
+      "logo": "https://static.alchemyapi.io/images/emblems/ink-mainnet.svg",
+      "chainId": 57073,
+      "isTestnet": false
+    },
+    {
+      "id": "ink-sepolia",
+      "name": "Ink Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/ink-testnet.svg",
+      "chainId": 763373,
+      "isTestnet": true
+    },
+    {
+      "id": "iota-mainnet",
+      "name": "Iota",
+      "logo": "https://static.alchemyapi.io/images/emblems/iota-mainnet.svg",
+      "chainId": 8822,
+      "isTestnet": false
+    },
+    {
+      "id": "iota-testnet",
+      "name": "Iota Testnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/iota-testnet.svg",
+      "chainId": 1075,
+      "isTestnet": true
+    },
+    {
+      "id": "lens-mainnet",
+      "name": "Lens Mainnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/lens-mainnet.svg",
+      "chainId": 232,
+      "isTestnet": true
+    },
+    {
+      "id": "lens-sepolia",
+      "name": "Lens Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/lens-testnet.svg",
+      "chainId": 37111,
+      "isTestnet": true
+    },
+    {
+      "id": "linea-mainnet",
+      "name": "Linea",
+      "logo": "https://static.alchemyapi.io/images/emblems/linea-mainnet.svg",
+      "chainId": 59144,
+      "isTestnet": false
+    },
+    {
+      "id": "linea-sepolia",
+      "name": "Linea Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/linea-testnet.svg",
+      "chainId": 59141,
+      "isTestnet": true
+    },
+    {
+      "id": "lumia-prism",
+      "name": "Lumia Prism",
+      "logo": "https://static.alchemyapi.io/images/emblems/lumia-mainnet.svg",
+      "chainId": 994873017,
+      "isTestnet": false
+    },
+    {
+      "id": "lumia-testnet",
+      "name": "Lumia Testnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/lumia-testnet.svg",
+      "chainId": 1952959480,
+      "isTestnet": true
+    },
+    {
+      "id": "mantle-mainnet",
+      "name": "Mantle",
+      "logo": "https://static.alchemyapi.io/images/emblems/mantle-mainnet.svg",
+      "chainId": 5000,
+      "isTestnet": false
+    },
+    {
+      "id": "mantle-sepolia",
+      "name": "Mantle Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/mantle-testnet.svg",
+      "chainId": 5003,
+      "isTestnet": true
+    },
+    {
+      "id": "megaeth-testnet",
+      "name": "Mega Testnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/mega-testnet.svg",
+      "chainId": 6342,
+      "isTestnet": false
+    },
+    {
+      "id": "metis-mainnet",
+      "name": "Metis",
+      "logo": "https://static.alchemyapi.io/images/emblems/metis-mainnet.svg",
+      "chainId": 1088,
+      "isTestnet": false
+    },
+    {
+      "id": "monad-testnet",
+      "name": "Monad Testnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/monad-testnet.svg",
+      "chainId": 10143,
+      "isTestnet": true
+    },
+    {
+      "id": "mode-mainnet",
+      "name": "Mode",
+      "logo": "https://static.alchemyapi.io/images/emblems/mode-mainnet.svg",
+      "chainId": 34443,
+      "isTestnet": false
+    },
+    {
+      "id": "mode-sepolia",
+      "name": "Mode Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/mode-testnet.svg",
+      "chainId": 919,
+      "isTestnet": true
+    },
+    {
+      "id": "morph-mainnet",
+      "name": "Morph",
+      "logo": "https://cryptologos.cc/logos/morph-logo.svg",
+      "chainId": 0,
+      "isTestnet": false
+    },
+    {
+      "id": "morph-holesky",
+      "name": "Morph Holesky",
+      "logo": "https://cryptologos.cc/logos/morph-logo.svg",
+      "chainId": 0,
+      "isTestnet": true
+    },
+    {
+      "id": "omni-mainnet",
+      "name": "Omni",
+      "logo": "https://cryptologos.cc/logos/omni-logo.svg",
+      "chainId": 0,
+      "isTestnet": false
+    },
+    {
+      "id": "omni-omega",
+      "name": "Omni Omega",
+      "logo": "https://cryptologos.cc/logos/omni-logo.svg",
+      "chainId": 0,
+      "isTestnet": true
+    },
+    {
+      "id": "opbnb-mainnet",
+      "name": "opBNB",
+      "logo": "https://static.alchemyapi.io/images/emblems/opbnb-mainnet.svg",
+      "chainId": 204,
+      "isTestnet": false
+    },
+    {
+      "id": "opbnb-testnet",
+      "name": "opBNB Testnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/opbnb-testnet.svg",
+      "chainId": 5611,
+      "isTestnet": true
+    },
+    {
+      "id": "optimism-mainnet",
+      "name": "Optimism Mainnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/opt-mainnet.svg",
+      "chainId": 10,
+      "isTestnet": false
+    },
+    {
+      "id": "optimism-sepolia",
+      "name": "Optimism Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/opt-testnet.svg",
+      "chainId": 11155420,
+      "isTestnet": true
+    },
+    {
+      "id": "palm-mainnet",
+      "name": "Palm",
+      "logo": "https://static.alchemyapi.io/images/emblems/palm-mainnet.svg",
+      "chainId": 11297108109,
+      "isTestnet": false
+    },
+    {
+      "id": "palm-testnet",
+      "name": "Palm Testnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/palm-testnet.svg",
+      "chainId": 11297108099,
+      "isTestnet": true
+    },
+    {
+      "id": "peaq-mainnet",
+      "name": "Peaq",
+      "logo": "https://cryptologos.cc/logos/peaq-logo.svg",
+      "chainId": 0,
+      "isTestnet": false
+    },
+    {
+      "id": "polynomial-mainnet",
+      "name": "Polynomial",
+      "logo": "https://static.alchemyapi.io/images/emblems/polynomial-mainnet.svg",
+      "chainId": 8008,
+      "isTestnet": false
+    },
+    {
+      "id": "polynomial-sepolia",
+      "name": "Polynomial Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/polynomial-testnet.svg",
+      "chainId": 8009,
+      "isTestnet": true
+    },
+    {
+      "id": "polygon-mainnet",
+      "name": "Polygon",
+      "logo": "https://static.alchemyapi.io/images/emblems/matic-mainnet.svg",
+      "chainId": 137,
+      "isTestnet": false
+    },
+    {
+      "id": "polygon-amoy",
+      "name": "Polygon Amoy",
+      "logo": "https://static.alchemyapi.io/images/emblems/matic-testnet.svg",
+      "chainId": 80002,
+      "isTestnet": true
+    },
+    {
+      "id": "polygon-zkevm-mainnet",
+      "name": "Polygon zkEVM",
+      "logo": "https://static.alchemyapi.io/images/emblems/polygonzkevm-mainnet.svg",
+      "chainId": 1101,
+      "isTestnet": false
+    },
+    {
+      "id": "polygon-zkevm-cardona",
+      "name": "Polygon zkEVM Cardona",
+      "logo": "https://static.alchemyapi.io/images/emblems/polygonzkevm-testnet.svg",
+      "chainId": 2442,
+      "isTestnet": true
+    },
+    {
+      "id": "race-mainnet",
+      "name": "Race",
+      "logo": "https://static.alchemyapi.io/images/emblems/race-mainnet.svg",
+      "chainId": 6805,
+      "isTestnet": false
+    },
+    {
+      "id": "race-sepolia",
+      "name": "Race Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/race-testnet.svg",
+      "chainId": 6806,
+      "isTestnet": true
+    },
+    {
+      "id": "ronin-mainnet",
+      "name": "Ronin",
+      "logo": "https://static.alchemyapi.io/images/emblems/ronin-mainnet.svg",
+      "chainId": 2020,
+      "isTestnet": false
+    },
+    {
+      "id": "ronin-saigon",
+      "name": "Ronin Saigon",
+      "logo": "https://static.alchemyapi.io/images/emblems/ronin-testnet.svg",
+      "chainId": 2021,
+      "isTestnet": true
+    },
+    {
+      "id": "rootstock-mainnet",
+      "name": "Rootstock",
+      "logo": "https://static.alchemyapi.io/images/emblems/rootstock-mainnet.svg",
+      "chainId": 30,
+      "isTestnet": false
+    },
+    {
+      "id": "rootstock-testnet",
+      "name": "Rootstock Testnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/rootstock-testnet.svg",
+      "chainId": 31,
+      "isTestnet": true
+    },
+    {
+      "id": "scroll-mainnet",
+      "name": "Scroll",
+      "logo": "https://static.alchemyapi.io/images/emblems/scroll-mainnet.svg",
+      "chainId": 534352,
+      "isTestnet": false
+    },
+    {
+      "id": "scroll-sepolia",
+      "name": "Scroll Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/scroll-testnet.svg",
+      "chainId": 534351,
+      "isTestnet": true
+    },
+    {
+      "id": "sei-mainnet",
+      "name": "Sei Mainnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/sei-mainnet.svg",
+      "chainId": 1329,
+      "isTestnet": true
+    },
+    {
+      "id": "sei-testnet",
+      "name": "Sei Testnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/sei-testnet.svg",
+      "chainId": 1328,
+      "isTestnet": true
+    },
+    {
+      "id": "settius-sepolia",
+      "name": "Settius Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/settius-testnet.svg",
+      "chainId": 5373,
+      "isTestnet": true
+    },
+    {
+      "id": "shape-mainnet",
+      "name": "Shape",
+      "logo": "https://static.alchemyapi.io/images/emblems/shape-mainnet.svg",
+      "chainId": 360,
+      "isTestnet": false
+    },
+    {
+      "id": "shape-sepolia",
+      "name": "Shape Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/shape-testnet.svg",
+      "chainId": 11011,
+      "isTestnet": true
+    },
+    {
+      "id": "soneium-mainnet",
+      "name": "Soneium",
+      "logo": "https://static.alchemyapi.io/images/emblems/soneium-mainnet.svg",
+      "chainId": 1868,
+      "isTestnet": false
+    },
+    {
+      "id": "soneium-minato",
+      "name": "Soneium Minato",
+      "logo": "https://static.alchemyapi.io/images/emblems/soneium-testnet.svg",
+      "chainId": 1946,
+      "isTestnet": false
+    },
+    {
+      "id": "soneium-sepolia",
+      "name": "Soneium Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/soneium-testnet.svg",
+      "chainId": 1946,
+      "isTestnet": true
+    },
+    {
+      "id": "solana-mainnet",
+      "name": "Solana",
+      "logo": "https://cryptologos.cc/logos/solana-sol-logo.svg",
+      "isTestnet": false
+    },
+    {
+      "id": "solana-devnet",
+      "name": "Solana Devnet",
+      "logo": "https://cryptologos.cc/logos/solana-sol-logo.svg",
+      "isTestnet": true
+    },
+    {
+      "id": "solana-testnet",
+      "name": "Solana Testnet",
+      "logo": "https://cryptologos.cc/logos/solana-sol-logo.svg",
+      "isTestnet": true
+    },
+    {
+      "id": "sonic-mainnet",
+      "name": "Sonic",
+      "logo": "https://static.alchemyapi.io/images/emblems/sonic-mainnet.svg",
+      "chainId": 146,
+      "isTestnet": false
+    },
+    {
+      "id": "sonic-blaze",
+      "name": "Sonic Blaze",
+      "logo": "https://static.alchemyapi.io/images/emblems/sonic-testnet.svg",
+      "chainId": 57054,
+      "isTestnet": true
+    },
+    {
+      "id": "starknet-mainnet",
+      "name": "StarkNet",
+      "logo": "https://static.alchemyapi.io/images/emblems/starknet-mainnet.svg",
+      "chainId": 0,
+      "isTestnet": false
+    },
+    {
+      "id": "starknet-sepolia",
+      "name": "StarkNet Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/starknet-testnet.svg",
+      "chainId": 0,
+      "isTestnet": true
+    },
+    {
+      "id": "unichain-mainnet",
+      "name": "Unichain",
+      "logo": "https://static.alchemyapi.io/images/emblems/unichain-mainnet.svg",
+      "chainId": 130,
+      "isTestnet": false
+    },
+    {
+      "id": "unichain-sepolia",
+      "name": "Unichain Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/unichain-testnet.svg",
+      "chainId": 1301,
+      "isTestnet": true
+    },
+    {
+      "id": "worldchain-mainnet",
+      "name": "World Chain",
+      "logo": "https://static.alchemyapi.io/images/emblems/worldchain-mainnet.svg",
+      "chainId": 480,
+      "isTestnet": false
+    },
+    {
+      "id": "worldchain-sepolia",
+      "name": "World Chain Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/worldchain-testnet.svg",
+      "chainId": 4801,
+      "isTestnet": true
+    },
+    {
+      "id": "xmtp-sepolia",
+      "name": "XMTP Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/xmtp-testnet.svg",
+      "chainId": 241320161,
+      "isTestnet": true
+    },
+    {
+      "id": "zetachain-mainnet",
+      "name": "ZetaChain",
+      "logo": "https://static.alchemyapi.io/images/emblems/zetachain-mainnet.svg",
+      "chainId": 7000,
+      "isTestnet": false
+    },
+    {
+      "id": "zetachain-testnet",
+      "name": "ZetaChain Testnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/zetachain-testnet.svg",
+      "chainId": 7001,
+      "isTestnet": true
+    },
+    {
+      "id": "zksync-mainnet",
+      "name": "zkSync Era",
+      "logo": "https://static.alchemyapi.io/images/emblems/zksync-mainnet.svg",
+      "chainId": 324,
+      "isTestnet": false
+    },
+    {
+      "id": "zksync-sepolia",
+      "name": "zkSync Era Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/zksync-testnet.svg",
+      "chainId": 300,
+      "isTestnet": true
+    },
+    {
+      "id": "zora-mainnet",
+      "name": "Zora",
+      "logo": "https://static.alchemyapi.io/images/emblems/zora-mainnet.svg",
+      "chainId": 7777777,
+      "isTestnet": false
+    },
+    {
+      "id": "zora-sepolia",
+      "name": "Zora Sepolia",
+      "logo": "https://static.alchemyapi.io/images/emblems/zora-testnet.svg",
+      "chainId": 999999999,
+      "isTestnet": true
+    },
+    {
+      "id": "zircuit-mainnet",
+      "name": "Zircuit",
+      "logo": "https://storage.googleapis.com/tenderly-public-assets/networks/48900.svg",
+      "chainId": 48900,
+      "isTestnet": false
+    },
+    {
+      "id": "zircuit-garfield-testnet",
+      "name": "Zircuit Garfield Testnet",
+      "logo": "https://storage.googleapis.com/tenderly-public-assets/networks/48898.svg",
+      "chainId": 48898,
+      "isTestnet": true
+    }
+  ]
+}
