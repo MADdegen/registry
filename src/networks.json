@@ -333,13 +333,6 @@
       "isTestnet": false
     },
     {
-      "id": "degen-sepolia",
-      "name": "Degen Sepolia",
-      "logo": "https://static.alchemyapi.io/images/emblems/degen-testnet.svg",
-      "chainId": 6666666661,
-      "isTestnet": true
-    },
-    {
       "id": "ethereum-holesky",
       "name": "Ethereum Holesky",
       "logo": "https://static.alchemyapi.io/images/emblems/eth-testnet.svg",
@@ -1108,8 +1101,14 @@
     {
       "id": "sui-mainnet",
       "name": "Sui",
-      "logo": "https://cryptologos.cc/logos/sui-sui-logo.svg",
+      "logo": "https://static.alchemyapi.io/images/emblems/sui-mainnet.svg",
       "isTestnet": false
+    },
+    {
+      "id": "sui-testnet",
+      "name": "Sui Testnet",
+      "logo": "https://static.alchemyapi.io/images/emblems/sui-testnet.svg",
+      "isTestnet": true
     },
     {
       "id": "superseed-mainnet",
