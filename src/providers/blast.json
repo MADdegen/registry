@@ -70,7 +70,6 @@
     "shape-mainnet",
     "shape-sepolia",
     "soneium-mainnet",
-    "soneium-sepolia",
     "sonic-blaze",
     "sonic-mainnet",
     "starknet-mainnet",
@@ -100,7 +99,6 @@
     "flow-evm-testnet": "flow-testnet",
     "lens-sepolia": "lens-testnet",
     "lumia-prism": "lumia-mainnet",
-    "soneium-sepolia": "soneium-minato",
     "xmtp-sepolia": "xmtp-testnet"
   }
 }
