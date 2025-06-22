@@ -7,6 +7,12 @@
       "isTestnet": true
     },
     {
+      "id": "0g-newton-testnet",
+      "name": "0g Newton Testnet",
+      "logo": "https://cryptologos.cc/logos/0g-logo.svg",
+      "isTestnet": true
+    },
+    {
       "id": "abstract-mainnet",
       "name": "Abstract",
       "logo": "https://static.alchemyapi.io/images/emblems/abstract-mainnet.svg",
@@ -225,14 +231,14 @@
     },
     {
       "id": "bsc-mainnet",
-      "name": "BNB Smart Chain",
+      "name": "Binance Smart Chain",
       "logo": "https://static.alchemyapi.io/images/emblems/bnb-mainnet.svg",
       "chainId": 56,
       "isTestnet": false
     },
     {
       "id": "bsc-testnet",
-      "name": "BNB Smart Chain Testnet",
+      "name": "Binance Smart Chain Testnet",
       "logo": "https://static.alchemyapi.io/images/emblems/bnb-testnet.svg",
       "chainId": 97,
       "isTestnet": true
@@ -988,13 +994,6 @@
       "isTestnet": false
     },
     {
-      "id": "soneium-sepolia",
-      "name": "Soneium Sepolia",
-      "logo": "https://static.alchemyapi.io/images/emblems/soneium-testnet.svg",
-      "chainId": 1946,
-      "isTestnet": true
-    },
-    {
       "id": "sonic-blaze",
       "name": "Sonic Blaze",
       "logo": "https://static.alchemyapi.io/images/emblems/sonic-testnet.svg",
@@ -1283,6 +1282,246 @@
       "name": "Zora Sepolia",
       "logo": "https://static.alchemyapi.io/images/emblems/zora-testnet.svg",
       "chainId": 999999999,
+      "isTestnet": true
+    },
+    {
+      "id": "abstract-sepolia",
+      "name": "Abstract Sepolia",
+      "isTestnet": true
+    },
+    {
+      "id": "aleph-zero-mainnet",
+      "name": "Aleph Zero",
+      "isTestnet": false
+    },
+    {
+      "id": "aleph-zero-sepolia",
+      "name": "Aleph Zero Sepolia",
+      "isTestnet": true
+    },
+    {
+      "id": "axelar-mainnet",
+      "name": "Axelar",
+      "isTestnet": false
+    },
+    {
+      "id": "axelar-testnet",
+      "name": "Axelar Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "aurora-mainnet",
+      "name": "Aurora",
+      "isTestnet": false
+    },
+    {
+      "id": "aurora-testnet",
+      "name": "Aurora Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "core-mainnet",
+      "name": "Core",
+      "isTestnet": false
+    },
+    {
+      "id": "core-testnet",
+      "name": "Core Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "cosmos-testnet",
+      "name": "Cosmos Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "cronos-mainnet",
+      "name": "Cronos",
+      "isTestnet": false
+    },
+    {
+      "id": "cronos-testnet",
+      "name": "Cronos Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "cronos-zkevm-mainnet",
+      "name": "Cronos zkEVM",
+      "isTestnet": false
+    },
+    {
+      "id": "cronos-zkevm-testnet",
+      "name": "Cronos zkEVM Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "dogecoin-mainnet",
+      "name": "Dogecoin",
+      "isTestnet": false
+    },
+    {
+      "id": "dogecoin-testnet",
+      "name": "Dogecoin Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "dymension-mainnet",
+      "name": "Dymension",
+      "isTestnet": false
+    },
+    {
+      "id": "ethereum-beacon-mainnet",
+      "name": "Ethereum Beacon",
+      "isTestnet": false
+    },
+    {
+      "id": "ethereum-beacon-hoodi",
+      "name": "Ethereum Beacon Hoodi",
+      "isTestnet": true
+    },
+    {
+      "id": "ethereum-beacon-holesky",
+      "name": "Ethereum Beacon Holesky",
+      "isTestnet": true
+    },
+    {
+      "id": "ethereum-beacon-sepolia",
+      "name": "Ethereum Beacon Sepolia",
+      "isTestnet": true
+    },
+    {
+      "id": "everclear-mainnet",
+      "name": "Everclear",
+      "isTestnet": false
+    },
+    {
+      "id": "everclear-sepolia",
+      "name": "Everclear Sepolia",
+      "isTestnet": true
+    },
+    {
+      "id": "evmos-mainnet",
+      "name": "Evmos",
+      "isTestnet": false
+    },
+    {
+      "id": "evmos-testnet",
+      "name": "Evmos Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "filecoin-mainnet",
+      "name": "Filecoin",
+      "isTestnet": false
+    },
+    {
+      "id": "filecoin-testnet",
+      "name": "Filecoin Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "fuse-mainnet",
+      "name": "Fuse",
+      "isTestnet": false
+    },
+    {
+      "id": "goat-mainnet",
+      "name": "Goat",
+      "isTestnet": false
+    },
+    {
+      "id": "goat-testnet",
+      "name": "Goat Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "kaia-baobab",
+      "name": "Kaia Baobab",
+      "isTestnet": true
+    },
+    {
+      "id": "lisk-mainnet",
+      "name": "Lisk",
+      "isTestnet": false
+    },
+    {
+      "id": "lisk-sepolia",
+      "name": "Lisk Sepolia",
+      "isTestnet": true
+    },
+    {
+      "id": "moonbeam-mainnet",
+      "name": "Moonbeam",
+      "isTestnet": false
+    },
+    {
+      "id": "moonbeam-testnet",
+      "name": "Moonbeam Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "moonriver-mainnet",
+      "name": "Moonriver",
+      "isTestnet": false
+    },
+    {
+      "id": "moonriver-testnet",
+      "name": "Moonriver Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "neon-mainnet",
+      "name": "Neon",
+      "isTestnet": false
+    },
+    {
+      "id": "neon-devnet",
+      "name": "Neon Devnet",
+      "isTestnet": true
+    },
+    {
+      "id": "osmosis-testnet",
+      "name": "Osmosis Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "sei-devnet",
+      "name": "Sei Devnet",
+      "isTestnet": true
+    },
+    {
+      "id": "taiko-mainnet",
+      "name": "Taiko",
+      "isTestnet": false
+    },
+    {
+      "id": "taiko-hekla",
+      "name": "Taiko Hekla",
+      "isTestnet": true
+    },
+    {
+      "id": "telos-mainnet",
+      "name": "Telos",
+      "isTestnet": false
+    },
+    {
+      "id": "telos-testnet",
+      "name": "Telos Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "thundercore-mainnet",
+      "name": "ThunderCore",
+      "isTestnet": false
+    },
+    {
+      "id": "thundercore-testnet",
+      "name": "ThunderCore Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "zircuit-garfield",
+      "name": "Zircuit Garfield",
       "isTestnet": true
     }
   ]
