@@ -72,7 +72,7 @@ export class Registry {
   }
 
   buildEndpoint(config: EndpointConfig): string {
-    const { networkId, providerId, apiKey } = config;
+    const { networkId, providerId, apiKey, endpoint: endpointSlug } = config;
     const provider = this.getProviderById(providerId);
     const network = this.getNetworkById(networkId);
     if (!provider || !network) {
@@ -88,6 +88,19 @@ export class Registry {
     let endpoint = provider.endpoint;
     const networkIdentifier = provider.overrides?.[networkId] || networkId;
     endpoint = endpoint.replace("{network}", networkIdentifier);
+
+    // Special handling for QuickNode
+    if (providerId === "quicknode") {
+      if (!endpointSlug || !apiKey) {
+        throw new Error(
+          `QuickNode requires both 'endpoint' (slug) and 'apiKey' in EndpointConfig.`
+        );
+      }
+      endpoint = endpoint.replace("{endpoint}", endpointSlug);
+      endpoint = endpoint.replace("{apiKey}", apiKey);
+      return endpoint;
+    }
+
     if (apiKey) {
       endpoint = endpoint.replace("{apiKey}", apiKey);
     }

@@ -170,6 +170,7 @@ export const EndpointConfigSchema = object({
   networkId: NetworkIdSchema,
   providerId: ProviderIdSchema,
   apiKey: optional(string()),
+  endpoint: optional(string()),
 });
 
 export const ProviderNetworkSchema = object({

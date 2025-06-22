@@ -98,6 +98,7 @@ console.log("Polygon + Infura:", polygonInfuraEndpoint);
 const bitcoinQuickNodeConfig: EndpointConfig = {
   networkId: "bitcoin-mainnet", // Try typing 'bitcoin-' for suggestions!
   providerId: "quicknode", // Try typing 'quick' for suggestions!
+  endpoint: "your-quicknode-endpoint-slug", // Required for QuickNode
   apiKey: apiKey,
 };
 const bitcoinQuickNodeEndpoint = registry.buildEndpoint(bitcoinQuickNodeConfig);
@@ -213,11 +214,13 @@ const endpointConfigs: EndpointConfig[] = [
   {
     networkId: "arbitrum-mainnet",
     providerId: "quicknode",
+    endpoint: "your-quicknode-endpoint-slug", // Required for QuickNode
     apiKey: "quicknode-key",
   },
   {
     networkId: "bitcoin-mainnet",
     providerId: "quicknode",
+    endpoint: "your-quicknode-endpoint-slug", // Required for QuickNode
     apiKey: "quicknode-key",
   },
   { networkId: "solana-mainnet", providerId: "alchemy", apiKey: "alchemy-key" },
@@ -283,3 +286,62 @@ console.log("✅ TypeScript Example completed!");
 console.log(
   "💡 Tip: Open this file in your IDE and try typing the registry method calls to see suggestions!"
 );
+
+console.log("🔗 Blockchain Provider Registry Examples\n");
+
+// Example 1: Basic usage with Infura
+console.log("1️⃣ Infura Example:");
+const infuraEndpoint = registry.buildEndpoint({
+  networkId: "ethereum-mainnet",
+  providerId: "infura",
+  apiKey: "your-infura-api-key",
+});
+console.log(`   Endpoint: ${infuraEndpoint}\n`);
+
+// Example 2: QuickNode with endpoint slug
+console.log("2️⃣ QuickNode Example:");
+const quicknodeEndpoint = registry.buildEndpoint({
+  networkId: "abstract-mainnet",
+  providerId: "quicknode",
+  endpoint: "alien-silent-log", // Your QuickNode endpoint slug
+  apiKey: "48b897200dff3533de4e454bbeed46a3e74bb84e", // Your QuickNode secret/token
+});
+console.log(`   Endpoint: ${quicknodeEndpoint}\n`);
+
+// Example 3: Alchemy with API key
+console.log("3️⃣ Alchemy Example:");
+const alchemyEndpoint = registry.buildEndpoint({
+  networkId: "polygon-mainnet",
+  providerId: "alchemy",
+  apiKey: "your-alchemy-api-key",
+});
+console.log(`   Endpoint: ${alchemyEndpoint}\n`);
+
+// Example 4: Get provider-network compatibility
+console.log("4️⃣ Provider-Network Compatibility:");
+const ethereumMainnetProviders =
+  registry.getProvidersForNetwork("ethereum-mainnet");
+console.log(
+  `   Ethereum Mainnet providers: ${ethereumMainnetProviders
+    .map((p) => p.name)
+    .join(", ")}`
+);
+
+const quicknodeNetworks = registry.getNetworksForProvider("quicknode");
+console.log(
+  `   QuickNode supported networks: ${quicknodeNetworks.length} networks\n`
+);
+
+// Example 5: Error handling for missing QuickNode config
+console.log("5️⃣ Error Handling Example:");
+try {
+  registry.buildEndpoint({
+    networkId: "ethereum-mainnet",
+    providerId: "quicknode",
+    // Missing endpoint and apiKey - should throw error
+  });
+} catch (error) {
+  console.log(
+    `   Error: ${error instanceof Error ? error.message : String(error)}`
+  );
+}

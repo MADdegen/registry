@@ -2,7 +2,7 @@
   "id": "quicknode",
   "name": "QuickNode",
   "website": "https://quicknode.com",
-  "endpoint": "https://{network}.quiknode.pro/{apiKey}/",
+  "endpoint": "https://{endpoint}.{network}.quiknode.pro/{apiKey}/",
   "networks": [
     "abstract-mainnet",
     "abstract-testnet",

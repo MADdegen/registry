@@ -2,14 +2,14 @@ import { registry } from "../src/index";
 import { NetworkId, ProviderId } from "../src/types";
 
 // API Keys - you can replace these with your actual keys or use .env
-const API_KEYS: Record<ProviderId, string> = {
-  infura: process.env.INFURA_API_KEY || "your-infura-api-key",
-  alchemy: process.env.ALCHEMY_API_KEY || "your-alchemy-api-key",
-  quicknode: process.env.QUICKNODE_API_KEY || "your-quicknode-api-key",
-  thirdweb: process.env.THIRDWEB_API_KEY || "your-thirdweb-api-key",
-  blast: process.env.BLAST_API_KEY || "your-blast-api-key",
-  drpc: process.env.DRPC_API_KEY || "your-drpc-api-key",
-  tenderly: process.env.TENDERLY_API_KEY || "your-tenderly-api-key",
+const API_KEYS: Record<ProviderId, string | undefined> = {
+  infura: process.env.INFURA_API_KEY,
+  alchemy: process.env.ALCHEMY_API_KEY,
+  quicknode: process.env.QUICKNODE_API_KEY,
+  thirdweb: process.env.THIRDWEB_API_KEY,
+  blast: process.env.BLAST_API_KEY,
+  drpc: process.env.DRPC_API_KEY,
+  tenderly: process.env.TENDERLY_API_KEY,
 };
 
 interface TestResult {
@@ -27,12 +27,24 @@ async function testEndpoint(
   providerId: ProviderId
 ): Promise<TestResult> {
   const startTime = Date.now();
+  const apiKey = API_KEYS[providerId];
+
+  if (!apiKey) {
+    return {
+      networkId,
+      providerId,
+      endpoint: "N/A",
+      success: false,
+      error: "No API key provided",
+      responseTime: 0,
+    };
+  }
 
   try {
     const endpoint = registry.buildEndpoint({
       networkId,
       providerId,
-      apiKey: API_KEYS[providerId],
+      apiKey,
     });
 
     const response = await fetch(endpoint, {
@@ -99,12 +111,22 @@ async function testAllEndpoints() {
   console.log("🚀 Testing all provider endpoints with eth_blockNumber...\n");
 
   const results: TestResult[] = [];
-  const networks = registry.getNetworks();
   const providers = registry.getProviders();
 
   // Test each provider with their supported networks
   for (const provider of providers) {
-    console.log(`📡 Testing ${provider.name} (${provider.id})...`);
+    const providerId = provider.id;
+    const apiKey = API_KEYS[providerId];
+    console.log(apiKey);
+    // Skip provider if no API key is provided
+    if (!apiKey) {
+      console.log(
+        `⏭️  Skipping ${provider.name} (${providerId}) - no API key provided`
+      );
+      continue;
+    }
+
+    console.log(`\n📡 Testing ${provider.name} (${providerId})...`);
 
     for (const networkId of provider.networks) {
       const network = registry.getNetworkById(networkId);
@@ -115,7 +137,7 @@ async function testAllEndpoints() {
 
       console.log(`  Testing ${network.name} (${networkId})...`);
 
-      const result = await testEndpoint(networkId, provider.id);
+      const result = await testEndpoint(networkId, providerId);
       results.push(result);
 
       if (result.success) {
@@ -169,7 +191,7 @@ async function testAllEndpoints() {
   // Provider performance comparison
   console.log("\n🏆 Provider Performance:");
   const providerStats = providers.map((provider) => {
-    const providerResults = results.filter((r) => r.providerId === provider.id);
+    const providerResults = results.filter((r) => r.providerId === providerId);
     const successful = providerResults.filter((r) => r.success);
     const avgTime =
       successful.length > 0
