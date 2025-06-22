@@ -363,6 +363,13 @@
       "isTestnet": true
     },
     {
+      "id": "hyperliquid-mainnet",
+      "name": "Hyperliquid",
+      "logo": "https://static.alchemyapi.io/images/emblems/hyperliquid-mainnet.svg",
+      "chainId": 0,
+      "isTestnet": false
+    },
+    {
       "id": "immutable-zkevm-mainnet",
       "name": "Immutable zkEVM",
       "logo": "https://cryptologos.cc/logos/immutable-imx-logo.svg",
@@ -465,7 +472,7 @@
       "name": "Mega Testnet",
       "logo": "https://static.alchemyapi.io/images/emblems/mega-testnet.svg",
       "chainId": 6342,
-      "isTestnet": false
+      "isTestnet": true
     },
     {
       "id": "metis-mainnet",
