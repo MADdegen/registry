@@ -17,7 +17,7 @@ interface TestResult {
   providerId: ProviderId;
   endpoint: string;
   success: boolean;
-  blockNumber?: string;
+  response?: string;
   error?: string;
   responseTime?: number;
 }
@@ -241,7 +241,7 @@ async function testEndpoint(
       providerId,
       endpoint,
       success: true,
-      blockNumber: String(data.result),
+      response: String(data.result),
       responseTime,
     };
   } catch (error) {
@@ -290,9 +290,10 @@ async function testAllEndpoints() {
       results.push(result);
 
       if (result.success) {
-        const rpcMethod = getRpcMethod(networkId);
         console.log(
-          `    ✅ Success: ${rpcMethod.method} = ${result.blockNumber} (${result.responseTime}ms)`
+          `    ✅ Success: ${JSON.stringify(result.response, null, 2)} (${
+            result.responseTime
+          }ms)`
         );
       } else {
         console.log(
