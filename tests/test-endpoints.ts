@@ -22,6 +22,35 @@ interface TestResult {
   responseTime?: number;
 }
 
+// Helper function to get network-specific RPC method and parameters
+function getRpcMethod(networkId: NetworkId): { method: string; params: any[] } {
+  // StarkNet networks
+  if (networkId === "starknet-mainnet" || networkId === "starknet-sepolia") {
+    return {
+      method: "starknet_blockNumber",
+      params: [],
+    };
+  }
+
+  // Solana networks
+  if (
+    networkId === "solana-mainnet" ||
+    networkId === "solana-devnet" ||
+    networkId === "solana-testnet"
+  ) {
+    return {
+      method: "getSlot",
+      params: [],
+    };
+  }
+
+  // Default to eth_blockNumber for all other networks
+  return {
+    method: "eth_blockNumber",
+    params: [],
+  };
+}
+
 async function testEndpoint(
   networkId: NetworkId,
   providerId: ProviderId
@@ -47,6 +76,8 @@ async function testEndpoint(
       apiKey,
     });
 
+    const rpcMethod = getRpcMethod(networkId);
+
     const response = await fetch(endpoint, {
       method: "POST",
       headers: {
@@ -54,8 +85,8 @@ async function testEndpoint(
       },
       body: JSON.stringify({
         jsonrpc: "2.0",
-        method: "eth_blockNumber",
-        params: [],
+        method: rpcMethod.method,
+        params: rpcMethod.params,
         id: 1,
       }),
     });
@@ -108,7 +139,9 @@ async function testEndpoint(
 }
 
 async function testAllEndpoints() {
-  console.log("🚀 Testing all provider endpoints with eth_blockNumber...\n");
+  console.log(
+    "🚀 Testing all provider endpoints with network-specific RPC methods...\n"
+  );
 
   const results: TestResult[] = [];
   const providers = registry.getProviders();
@@ -141,8 +174,9 @@ async function testAllEndpoints() {
       results.push(result);
 
       if (result.success) {
+        const rpcMethod = getRpcMethod(networkId);
         console.log(
-          `    ✅ Success: Block ${result.blockNumber} (${result.responseTime}ms)`
+          `    ✅ Success: ${rpcMethod.method} = ${result.blockNumber} (${result.responseTime}ms)`
         );
       } else {
         console.log(
@@ -191,7 +225,7 @@ async function testAllEndpoints() {
   // Provider performance comparison
   console.log("\n🏆 Provider Performance:");
   const providerStats = providers.map((provider) => {
-    const providerResults = results.filter((r) => r.providerId === providerId);
+    const providerResults = results.filter((r) => r.providerId === provider.id);
     const successful = providerResults.filter((r) => r.success);
     const avgTime =
       successful.length > 0
