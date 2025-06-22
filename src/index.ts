@@ -24,8 +24,18 @@ import thirdweb from "./providers/thirdweb.json";
 import blast from "./providers/blast.json";
 import drpc from "./providers/drpc.json";
 import tenderly from "./providers/tenderly.json";
+import chainstack from "./providers/chainstack.json";
 
-const providers = [infura, alchemy, quicknode, thirdweb, blast, drpc, tenderly];
+const providers = [
+  infura,
+  alchemy,
+  quicknode,
+  thirdweb,
+  blast,
+  drpc,
+  tenderly,
+  chainstack,
+];
 
 export const registry = new Registry({
   networks: networks.networks,
