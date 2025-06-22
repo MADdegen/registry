@@ -13,6 +13,8 @@ import {
 export const NetworkIdSchema = union([
   literal("abstract-mainnet"),
   literal("abstract-testnet"),
+  literal("anime-mainnet"),
+  literal("anime-sepolia"),
   literal("apechain-curtis"),
   literal("apechain-mainnet"),
   literal("arbitrum-mainnet"),
@@ -63,6 +65,7 @@ export const NetworkIdSchema = union([
   literal("flow-evm-testnet"),
   literal("frax-mainnet"),
   literal("frax-sepolia"),
+  literal("gensyn-testnet"),
   literal("geist-mainnet"),
   literal("geist-polter"),
   literal("gnosis-chiado"),
