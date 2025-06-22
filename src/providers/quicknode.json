@@ -62,6 +62,7 @@
     "lens-mainnet",
     "lens-testnet",
     "linea-mainnet",
+    "linea-sepolia",
     "litecoin-mainnet",
     "mantle-mainnet",
     "mantle-sepolia",
@@ -121,7 +122,6 @@
     "zora-mainnet"
   ],
   "networkOverrides": {
-    "avalanche-fuji": "avalanche-testnet",
     "berachain-mainnet": "bera-mainnet",
     "bitcoin-mainnet": "btc",
     "bitcoin-testnet": "btc-testnet",
@@ -135,9 +135,17 @@
     "polygon-amoy": "matic-amoy",
     "polygon-mainnet": "matic",
     "polygon-zkevm-cardona": "zkevm-cardona",
-    "polygon-zkevm-mainnet": "zkevm-mainnet"
+    "polygon-zkevm-mainnet": "zkevm-mainnet",
+    "starknet-mainnet": "strk-mainnet",
+    "starknet-sepolia": "strk-sepolia"
   },
   "endpointOverrides": {
-    "avalanche-mainnet": "https://{endpoint}.avalanche-mainnet.quiknode.pro/{apiKey}/ext/bc/C/rpc/"
+    "avalanche-fuji": "https://{endpoint}.avalanche-testnet.quiknode.pro/{apiKey}/ext/bc/C/rpc/",
+    "avalanche-mainnet": "https://{endpoint}.avalanche-mainnet.quiknode.pro/{apiKey}/ext/bc/C/rpc/",
+    "flare-mainnet": "https://{endpoint}.flare-mainnet.quiknode.pro/{apiKey}/ext/bc/C/rpc/",
+    "fuel-mainnet": "https://{endpoint}.fuel-mainnet.quiknode.pro/{apiKey}/v1/graphql",
+    "fuel-sepolia": "https://{endpoint}.fuel-sepolia.quiknode.pro/{apiKey}/v1/graphql",
+    "ton-mainnet": "https://{endpoint}.ton-mainnet.quiknode.pro/{apiKey}/jsonRPC",
+    "tron-mainnet": "https://{endpoint}.tron-mainnet.quiknode.pro/{apiKey}/jsonrpc"
   }
 }

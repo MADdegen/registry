@@ -36,8 +36,6 @@
     "flow-evm-testnet",
     "fraxtal-mainnet",
     "fraxtal-sepolia",
-    "geist-mainnet",
-    "geist-polter",
     "gnosis-chiado",
     "gnosis-mainnet",
     "ink-mainnet",
@@ -87,7 +85,7 @@
     "zksync-mainnet",
     "zksync-sepolia"
   ],
-  "overrides": {
+  "networkOverrides": {
     "arbitrum-mainnet": "arbitrum-one",
     "astar-mainnet": "astar",
     "avalanche-fuji": "ava-testnet",

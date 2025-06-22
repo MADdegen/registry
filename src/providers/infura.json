@@ -39,7 +39,7 @@
     "unichain-mainnet",
     "unichain-sepolia"
   ],
-  "overrides": {
+  "networkOverrides": {
     "ethereum-holesky": "holesky",
     "ethereum-hoodi": "hoodi",
     "ethereum-mainnet": "mainnet",

@@ -79,7 +79,7 @@
     "zksync-mainnet",
     "zksync-sepolia"
   ],
-  "overrides": {
+  "networkOverrides": {
     "avalanche-mainnet": "avalanche",
     "berachain-mainnet": "berachain",
     "boba-mainnet": "boba-ethereum",

@@ -35,7 +35,6 @@
     "crossfi-mainnet",
     "crossfi-testnet",
     "degen-mainnet",
-    "degen-sepolia",
     "ethereum-holesky",
     "ethereum-hoodi",
     "ethereum-mainnet",
@@ -45,8 +44,6 @@
     "flow-evm-testnet",
     "fraxtal-mainnet",
     "fraxtal-sepolia",
-    "geist-mainnet",
-    "geist-polter",
     "gnosis-chiado",
     "gnosis-mainnet",
     "hyperliquid-mainnet",
@@ -99,6 +96,8 @@
     "starknet-sepolia",
     "story-aeneid",
     "story-mainnet",
+    "sui-mainnet",
+    "sui-testnet",
     "superseed-mainnet",
     "superseed-sepolia",
     "tea-sepolia",
@@ -114,7 +113,7 @@
     "zora-mainnet",
     "zora-sepolia"
   ],
-  "overrides": {
+  "networkOverrides": {
     "arbitrum-mainnet": "arb-mainnet",
     "arbitrum-nova-mainnet": "arbnova-mainnet",
     "arbitrum-sepolia": "arb-sepolia",
@@ -128,6 +127,8 @@
     "ethereum-sepolia": "eth-sepolia",
     "flow-evm-mainnet": "flow-mainnet",
     "flow-evm-testnet": "flow-testnet",
+    "fraxtal-mainnet": "frax-mainnet",
+    "fraxtal-sepolia": "frax-sepolia",
     "optimism-mainnet": "opt-mainnet",
     "optimism-sepolia": "opt-sepolia",
     "polygon-zkevm-cardona": "polygonzkevm-cardona",
