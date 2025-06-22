@@ -23,14 +23,7 @@ export class Registry {
     } catch (error) {
       console.error("Failed to parse registry data:", error);
       if (error instanceof ValiError) {
-        const issues = error.issues
-          .map(
-            (issue) =>
-              `${issue.path?.map((p: any) => p.key).join(".") || "root"}: ${
-                issue.message
-              }`
-          )
-          .join(", ");
+        const issues = error.issues.map((issue) => issue.message).join(", ");
         throw new Error(`Invalid registry data: ${issues}`);
       }
       throw new Error(
