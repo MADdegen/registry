@@ -422,25 +422,18 @@
       "isTestnet": true
     },
     {
-      "id": "frax-mainnet",
+      "id": "fraxtal-mainnet",
       "name": "Frax",
       "logo": "https://static.alchemyapi.io/images/emblems/frax-mainnet.svg",
       "chainId": 252,
       "isTestnet": false
     },
     {
-      "id": "frax-sepolia",
+      "id": "fraxtal-sepolia",
       "name": "Frax Sepolia",
       "logo": "https://static.alchemyapi.io/images/emblems/frax-testnet.svg",
       "chainId": 2522,
       "isTestnet": true
-    },
-    {
-      "id": "fraxtal-mainnet",
-      "name": "Fraxtal",
-      "logo": "https://cryptologos.cc/logos/fraxtal-logo.svg",
-      "chainId": 252,
-      "isTestnet": false
     },
     {
       "id": "fuel-mainnet",
