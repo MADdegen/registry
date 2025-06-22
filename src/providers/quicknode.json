@@ -120,7 +120,7 @@
     "zksync-sepolia",
     "zora-mainnet"
   ],
-  "overrides": {
+  "networkOverrides": {
     "avalanche-fuji": "avalanche-testnet",
     "berachain-mainnet": "bera-mainnet",
     "bitcoin-mainnet": "btc",
@@ -136,5 +136,8 @@
     "polygon-mainnet": "matic",
     "polygon-zkevm-cardona": "zkevm-cardona",
     "polygon-zkevm-mainnet": "zkevm-mainnet"
+  },
+  "endpointOverrides": {
+    "avalanche-mainnet": "https://{endpoint}.avalanche-mainnet.quiknode.pro/{apiKey}/ext/bc/C/rpc/"
   }
 }

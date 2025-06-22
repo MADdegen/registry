@@ -9,6 +9,20 @@ import {
 import { NetworkSchema, ProviderSchema } from "./schemas";
 import { parse, array, ValiError } from "valibot";
 
+/**
+ * Replaces {var} placeholders in a template string with values from the vars object.
+ * Unmatched placeholders are left as-is.
+ */
+function substituteVars(
+  template: string,
+  vars: Record<string, string | undefined>
+): string {
+  return template.replace(/{(\w+)}/g, (_, key) => {
+    const value = vars[key];
+    return value !== undefined ? value : `{${key}}`;
+  });
+}
+
 export class Registry {
   private networks: Network[];
   private providers: Provider[];
@@ -78,25 +92,28 @@ export class Registry {
         `Provider ${providerId} does not support network ${networkId}`
       );
     }
+
+    // Check for endpoint override first (takes precedence)
+    if (provider.endpointOverrides?.[networkId]) {
+      const template = provider.endpointOverrides[networkId];
+      return substituteVars(template, {
+        endpoint: endpointSlug,
+        apiKey: apiKey,
+      });
+    }
+
+    // Use network override if available, otherwise use networkId
+    const networkIdentifier =
+      provider.networkOverrides?.[networkId] || networkId;
+
+    // Build the endpoint using the default template
     let endpoint = provider.endpoint;
-    const networkIdentifier = provider.overrides?.[networkId] || networkId;
-    endpoint = endpoint.replace("{network}", networkIdentifier);
+    endpoint = substituteVars(endpoint, {
+      network: networkIdentifier,
+      endpoint: endpointSlug,
+      apiKey: apiKey,
+    });
 
-    // Special handling for QuickNode
-    if (providerId === "quicknode") {
-      if (!endpointSlug || !apiKey) {
-        throw new Error(
-          `QuickNode requires both 'endpoint' (slug) and 'apiKey' in EndpointConfig.`
-        );
-      }
-      endpoint = endpoint.replace("{endpoint}", endpointSlug);
-      endpoint = endpoint.replace("{apiKey}", apiKey);
-      return endpoint;
-    }
-
-    if (apiKey) {
-      endpoint = endpoint.replace("{apiKey}", apiKey);
-    }
     return endpoint;
   }
 
