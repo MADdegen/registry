@@ -1455,19 +1455,14 @@
       "isTestnet": false
     },
     {
-      "id": "moonbeam-testnet",
-      "name": "Moonbeam Testnet",
+      "id": "moonbase-alpha",
+      "name": "Moonbase Alpha",
       "isTestnet": true
     },
     {
       "id": "moonriver-mainnet",
       "name": "Moonriver",
       "isTestnet": false
-    },
-    {
-      "id": "moonriver-testnet",
-      "name": "Moonriver Testnet",
-      "isTestnet": true
     },
     {
       "id": "neon-mainnet",
@@ -1523,6 +1518,166 @@
       "id": "zircuit-garfield",
       "name": "Zircuit Garfield",
       "isTestnet": true
+    },
+    {
+      "id": "gravity-alpha-sepolia",
+      "name": "Gravity Alpha Sepolia",
+      "isTestnet": true
+    },
+    {
+      "id": "haqq-mainnet",
+      "name": "HAQQ",
+      "isTestnet": false
+    },
+    {
+      "id": "harmony-mainnet",
+      "name": "Harmony",
+      "isTestnet": false
+    },
+    {
+      "id": "hashkey-mainnet",
+      "name": "HashKey",
+      "isTestnet": false
+    },
+    {
+      "id": "hashkey-testnet",
+      "name": "HashKey Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "kava-mainnet",
+      "name": "Kava",
+      "isTestnet": false
+    },
+    {
+      "id": "kava-testnet",
+      "name": "Kava Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "kroma-mainnet",
+      "name": "Kroma",
+      "isTestnet": false
+    },
+    {
+      "id": "kusama-mainnet",
+      "name": "Kusama",
+      "isTestnet": false
+    },
+    {
+      "id": "manta-mainnet",
+      "name": "Manta",
+      "isTestnet": false
+    },
+    {
+      "id": "manta-sepolia",
+      "name": "Manta Sepolia",
+      "isTestnet": true
+    },
+    {
+      "id": "merlin-mainnet",
+      "name": "Merlin",
+      "isTestnet": false
+    },
+    {
+      "id": "metal-mainnet",
+      "name": "Metal",
+      "isTestnet": false
+    },
+    {
+      "id": "metal-testnet",
+      "name": "Metal Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "mezo-testnet",
+      "name": "Mezo Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "neutron-testnet",
+      "name": "Neutron Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "oktc-mainnet",
+      "name": "OKT Chain",
+      "isTestnet": false
+    },
+    {
+      "id": "open-campus-sepolia",
+      "name": "Open Campus Sepolia",
+      "isTestnet": true
+    },
+    {
+      "id": "ozean-testnet",
+      "name": "Ozean Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "real-mainnet",
+      "name": "Real",
+      "isTestnet": false
+    },
+    {
+      "id": "ripple-mainnet",
+      "name": "Ripple",
+      "isTestnet": false
+    },
+    {
+      "id": "ripple-testnet",
+      "name": "Ripple Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "snaxchain-mainnet",
+      "name": "Snaxchain",
+      "isTestnet": false
+    },
+    {
+      "id": "swell-mainnet",
+      "name": "Swell",
+      "isTestnet": false
+    },
+    {
+      "id": "swell-testnet",
+      "name": "Swell Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "viction-mainnet",
+      "name": "Viction",
+      "isTestnet": false
+    },
+    {
+      "id": "viction-testnet",
+      "name": "Viction Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "wemix-mainnet",
+      "name": "Wemix",
+      "isTestnet": false
+    },
+    {
+      "id": "wemix-testnet",
+      "name": "Wemix Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "xlayer-mainnet",
+      "name": "XLayer",
+      "isTestnet": false
+    },
+    {
+      "id": "xlayer-testnet",
+      "name": "XLayer Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "zero-network-mainnet",
+      "name": "Zero Network",
+      "isTestnet": false
     }
   ]
 }
