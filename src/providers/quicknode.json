@@ -145,7 +145,6 @@
     "flare-mainnet": "https://{endpoint}.flare-mainnet.quiknode.pro/{apiKey}/ext/bc/C/rpc/",
     "fuel-mainnet": "https://{endpoint}.fuel-mainnet.quiknode.pro/{apiKey}/v1/graphql",
     "fuel-sepolia": "https://{endpoint}.fuel-sepolia.quiknode.pro/{apiKey}/v1/graphql",
-    "ton-mainnet": "https://{endpoint}.ton-mainnet.quiknode.pro/{apiKey}/jsonRPC",
     "tron-mainnet": "https://{endpoint}.tron-mainnet.quiknode.pro/{apiKey}/jsonrpc"
   }
 }
