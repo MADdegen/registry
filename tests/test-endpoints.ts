@@ -3,13 +3,14 @@ import { NetworkId, ProviderId } from "../src/types";
 
 // API Keys - you can replace these with your actual keys or use .env
 const API_KEYS: Record<ProviderId, string | undefined> = {
-  infura: process.env.INFURA_API_KEY,
   alchemy: process.env.ALCHEMY_API_KEY,
-  quicknode: process.env.QUICKNODE_API_KEY,
-  thirdweb: process.env.THIRDWEB_API_KEY,
   blast: process.env.BLAST_API_KEY,
+  chainstack: process.env.CHAINSTACK_API_KEY,
   drpc: process.env.DRPC_API_KEY,
+  infura: process.env.INFURA_API_KEY,
+  quicknode: process.env.QUICKNODE_API_KEY,
   tenderly: process.env.TENDERLY_API_KEY,
+  thirdweb: process.env.THIRDWEB_API_KEY,
 };
 
 interface TestResult {
@@ -39,6 +40,8 @@ function getRpcMethod(networkId: NetworkId): {
     case "bitcoin-mainnet":
     case "bitcoin-testnet":
     case "bitcoin-signet":
+    case "dogecoin-mainnet":
+    case "dogecoin-testnet":
       return {
         method: "POST",
         body: JSON.stringify({
@@ -49,10 +52,21 @@ function getRpcMethod(networkId: NetworkId): {
         }),
       };
 
+    case "axelar-mainnet":
+    case "axelar-testnet":
     case "cosmos-mainnet":
+    case "cosmos-testnet":
+    case "osmosis-mainnet":
+    case "osmosis-testnet":
+    case "neutron-testnet":
       return {
-        method: "GET",
-        path: "/block?height=20431584",
+        method: "POST",
+        body: JSON.stringify({
+          jsonrpc: "2.0",
+          id: 1,
+          method: "net_info",
+          params: [],
+        }),
       };
 
     case "celestia-mainnet":
@@ -64,6 +78,15 @@ function getRpcMethod(networkId: NetworkId): {
           method: "header.SyncState",
           params: [],
         }),
+      };
+
+    case "ethereum-beacon-mainnet":
+    case "ethereum-beacon-hoodi":
+    case "ethereum-beacon-holesky":
+    case "ethereum-beacon-sepolia":
+      return {
+        method: "GET",
+        path: "/eth/v1/beacon/genesis",
       };
 
     case "fuel-mainnet":
@@ -86,6 +109,28 @@ function getRpcMethod(networkId: NetworkId): {
           id: 1,
           method: "network_info",
           params: [],
+        }),
+      };
+
+    case "kusama-mainnet":
+    case "polkadot-mainnet":
+      return {
+        method: "POST",
+        body: JSON.stringify({
+          jsonrpc: "2.0",
+          id: 1,
+          method: "rpc_methods",
+          params: [],
+        }),
+      };
+
+    case "ripple-mainnet":
+    case "ripple-testnet":
+      return {
+        method: "POST",
+        body: JSON.stringify({
+          method: "ping",
+          params: [{}],
         }),
       };
 
@@ -146,13 +191,8 @@ function getRpcMethod(networkId: NetworkId): {
 
     case "ton-mainnet":
       return {
-        method: "POST",
-        body: JSON.stringify({
-          jsonrpc: "2.0",
-          id: 1,
-          method: "getMasterchainInfo",
-          params: [],
-        }),
+        method: "GET",
+        path: "/getMasterchainInfo",
       };
 
     default:
