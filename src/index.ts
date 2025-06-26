@@ -12,11 +12,11 @@ export type {
 export { Registry } from "./registry";
 
 // Data
-export { default as networks } from "./networks.json";
+export { default as networks } from "./networks/networks.json";
 
 // Default registry instance
 import { Registry } from "./registry";
-import networks from "./networks.json";
+import networks from "./networks/networks.json";
 import infura from "./providers/infura.json";
 import alchemy from "./providers/alchemy.json";
 import quicknode from "./providers/quicknode.json";
