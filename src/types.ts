@@ -6,7 +6,7 @@ import {
   ProviderSchema,
   EndpointConfigSchema,
   ProviderNetworkSchema,
-} from "./schemas";
+} from "./schemas/schemas";
 
 // Type definitions inferred from Valibot schemas
 export type NetworkId = InferInput<typeof NetworkIdSchema>;

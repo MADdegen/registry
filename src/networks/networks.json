@@ -588,12 +588,6 @@
       "isTestnet": true
     },
     {
-      "id": "lens-testnet",
-      "name": "Lens Testnet",
-      "logo": "https://cryptologos.cc/logos/lens-protocol-lens-logo.svg",
-      "isTestnet": true
-    },
-    {
       "id": "linea-mainnet",
       "name": "Linea",
       "logo": "https://static.alchemyapi.io/images/emblems/linea-mainnet.svg",
@@ -1405,11 +1399,6 @@
       "isTestnet": false
     },
     {
-      "id": "evmos-testnet",
-      "name": "Evmos Testnet",
-      "isTestnet": true
-    },
-    {
       "id": "filecoin-mainnet",
       "name": "Filecoin",
       "isTestnet": false
@@ -1685,9 +1674,9 @@
       "isTestnet": false
     },
     {
-      "id": "citrea-mainnet",
-      "name": "Citrea",
-      "isTestnet": false
+      "id": "citrea-signet",
+      "name": "Citrea Signet",
+      "isTestnet": true
     },
     {
       "id": "citrea-testnet",
@@ -1725,19 +1714,14 @@
       "isTestnet": false
     },
     {
-      "id": "multiversx-testnet",
-      "name": "MultiversX Testnet",
+      "id": "multiversx-devnet",
+      "name": "MultiversX Devnet",
       "isTestnet": true
     },
     {
       "id": "oktc-testnet",
       "name": "OKTC Testnet",
       "isTestnet": true
-    },
-    {
-      "id": "rivalz-mainnet",
-      "name": "Rivalz",
-      "isTestnet": false
     },
     {
       "id": "rivalz-testnet",

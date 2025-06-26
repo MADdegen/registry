@@ -6,7 +6,7 @@ import {
   EndpointConfig,
   ProviderNetwork,
 } from "./types";
-import { NetworkSchema, ProviderSchema } from "./schemas";
+import { NetworkSchema, ProviderSchema } from "./schemas/schemas";
 import { parse, array, ValiError } from "valibot";
 
 /**
