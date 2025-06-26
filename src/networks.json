@@ -1678,6 +1678,86 @@
       "id": "zero-network-mainnet",
       "name": "Zero Network",
       "isTestnet": false
+    },
+    {
+      "id": "avail-mainnet",
+      "name": "Avail",
+      "isTestnet": false
+    },
+    {
+      "id": "citrea-mainnet",
+      "name": "Citrea",
+      "isTestnet": false
+    },
+    {
+      "id": "citrea-testnet",
+      "name": "Citrea Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "dymension-testnet",
+      "name": "Dymension Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "mande-mainnet",
+      "name": "Mande",
+      "isTestnet": false
+    },
+    {
+      "id": "mande-testnet",
+      "name": "Mande Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "moonbeam-testnet",
+      "name": "Moonbeam Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "moonriver-testnet",
+      "name": "Moonriver Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "multiversx-mainnet",
+      "name": "MultiversX",
+      "isTestnet": false
+    },
+    {
+      "id": "multiversx-testnet",
+      "name": "MultiversX Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "oktc-testnet",
+      "name": "OKTC Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "rivalz-mainnet",
+      "name": "Rivalz",
+      "isTestnet": false
+    },
+    {
+      "id": "rivalz-testnet",
+      "name": "Rivalz Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "sophia-mainnet",
+      "name": "Sophia",
+      "isTestnet": false
+    },
+    {
+      "id": "sophia-testnet",
+      "name": "Sophia Testnet",
+      "isTestnet": true
+    },
+    {
+      "id": "superseed-testnet",
+      "name": "Superseed Testnet",
+      "isTestnet": true
     }
   ]
 }
