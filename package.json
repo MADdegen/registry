@@ -28,6 +28,7 @@
     "src/networks.json"
   ],
   "dependencies": {
+    "dotenv": "16.6.0",
     "valibot": "1.1.0"
   }
 }
