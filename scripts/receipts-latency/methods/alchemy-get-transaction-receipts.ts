@@ -15,7 +15,7 @@ export async function testAlchemyGetTransactionReceipts(
   blockNumber: number
 ): Promise<AlchemyTransactionReceiptsResult | null> {
   // Only test for Alchemy providers
-  if (!provider.includes("alchemy")) {
+  if (provider !== "alchemy") {
     return null;
   }
 

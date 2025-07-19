@@ -19,7 +19,16 @@ export async function testBatchEthGetTransactionReceipt(
   const txHashes = await getBlockTransactions(endpoint, blockNumber);
 
   if (txHashes.length === 0) {
-    throw new Error("No transactions found in block");
+    console.error(`No transactions found in block ${blockNumber}`);
+    return {
+      provider,
+      method: "batch_eth_getTransactionReceipt",
+      blockNumber,
+      latency: 0,
+      success: false,
+      error: "No transactions found in block",
+      txCount: 0,
+    };
   }
 
   // Make batch request for transaction receipts

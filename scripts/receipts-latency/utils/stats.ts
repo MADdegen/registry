@@ -5,7 +5,7 @@ export function calculateStats(results: LatencyResult[]): LatencyStats[] {
 
   // Group results by provider and method
   for (const result of results) {
-    const key = `${result.provider}_${result.method}`;
+    const key = `${result.provider}.${result.method}`;
     if (!statsMap.has(key)) {
       statsMap.set(key, []);
     }
@@ -15,7 +15,7 @@ export function calculateStats(results: LatencyResult[]): LatencyStats[] {
   const stats: LatencyStats[] = [];
 
   for (const [key, methodResults] of statsMap) {
-    const [provider, method] = key.split("_", 2);
+    const [provider, method] = key.split(".", 2);
     const latencies = methodResults
       .filter((r) => r.success)
       .map((r) => r.latency)

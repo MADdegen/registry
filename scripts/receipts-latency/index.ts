@@ -1,7 +1,7 @@
 #!/usr/bin/env bun
 
-import { registry } from "../src/index";
-import { NetworkId } from "../src/types";
+import { registry } from "../../src/index";
+import { NetworkId } from "../../src/types";
 import { testEthGetBlockReceipts } from "./methods/eth-get-block-receipts";
 import { testAlchemyGetTransactionReceipts } from "./methods/alchemy-get-transaction-receipts";
 import { testBatchEthGetTransactionReceipt } from "./methods/batch-eth-get-transaction-receipt";
@@ -17,10 +17,10 @@ const QUICKNODE_ENDPOINT = process.env.QUICKNODE_ENDPOINT;
 // API Keys - configure these in your environment
 const API_KEYS: Partial<Record<string, string>> = {
   alchemy: process.env.ALCHEMY_API_KEY,
+  alchemyip: "random",
   quicknode: process.env.QUICKNODE_API_KEY,
   drpc: process.env.DRPC_API_KEY,
   blast: process.env.BLAST_API_KEY,
-  alchemy_ip: "random",
 };
 
 async function testBlock(
@@ -67,14 +67,14 @@ async function runBlockLatencyTest(): Promise<void> {
   // Configuration
   const networkId: NetworkId = "ethereum-mainnet";
   const providers: string[] = [
-    // "alchemy",
-    "alchemy_ip",
-    // "quicknode",
-    // "drpc",
-    // "blast",
+    "alchemy",
+    "alchemyip",
+    "quicknode",
+    "drpc",
+    "blast",
   ];
-  const startBlock = 20000000;
-  const endBlock = 20000020;
+  const startBlock = 15_000_000;
+  const endBlock = 15_000_100;
   const blockStep = 1;
 
   const allResults: LatencyResult[] = [];
@@ -97,22 +97,21 @@ async function runBlockLatencyTest(): Promise<void> {
   for (const providerId of providers) {
     const apiKey = API_KEYS[providerId];
 
-    if (!apiKey && providerId !== "alchemy_ip") {
+    if (!apiKey && providerId !== "alchemyip") {
       console.log(`⚠️  Skipping ${providerId} - no API key provided`);
       continue;
     }
 
     let endpoint: string;
 
-    if (providerId === "alchemy_ip") {
+    if (providerId === "alchemyip") {
       endpoint = "http://162.19.222.174:8545";
-    } else if (providerId === "quicknode") {
-      endpoint = QUICKNODE_ENDPOINT!;
     } else {
       endpoint = registry.buildEndpoint({
         networkId,
-        providerId: providerId as any, // Type assertion for custom provider
+        providerId: providerId as any,
         apiKey,
+        endpoint: providerId === "quicknode" ? QUICKNODE_ENDPOINT : undefined,
       });
     }
 
@@ -150,39 +149,18 @@ async function runBlockLatencyTest(): Promise<void> {
   }
 
   // Display results in a table format
-  console.log(
-    "Method".padEnd(30) +
-      "Provider".padEnd(15) +
-      "Success Rate".padEnd(12) +
-      "Avg (ms)".padEnd(10) +
-      "Min (ms)".padEnd(10) +
-      "Max (ms)".padEnd(10) +
-      "P50 (ms)".padEnd(10) +
-      "P90 (ms)"
-  );
-  console.log("-".repeat(100));
+  const tableData = stats.map((stat) => ({
+    Provider: stat.provider,
+    Method: stat.method,
+    "Success Rate": `${stat.successRate}%`,
+    "Min (ms)": stat.minLatency,
+    "Avg (ms)": stat.avgLatency,
+    "P50 (ms)": stat.p50Latency,
+    "P90 (ms)": stat.p90Latency,
+    "Max (ms)": stat.maxLatency,
+  }));
 
-  for (const stat of stats) {
-    const methodDisplay =
-      stat.method.length > 29
-        ? stat.method.substring(0, 26) + "..."
-        : stat.method;
-    const providerDisplay =
-      stat.provider.length > 14
-        ? stat.provider.substring(0, 11) + "..."
-        : stat.provider;
-
-    console.log(
-      methodDisplay.padEnd(30) +
-        providerDisplay.padEnd(15) +
-        `${stat.successRate}%`.padEnd(12) +
-        stat.avgLatency.toString().padEnd(10) +
-        stat.minLatency.toString().padEnd(10) +
-        stat.maxLatency.toString().padEnd(10) +
-        stat.p50Latency.toString().padEnd(10) +
-        stat.p90Latency.toString()
-    );
-  }
+  console.table(tableData);
 
   console.log("\n✅ Test completed!");
 }
