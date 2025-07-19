@@ -1,12 +1,12 @@
 import type { InferInput } from "valibot";
 import {
-  NetworkIdSchema,
   ProviderIdSchema,
   NetworkSchema,
   ProviderSchema,
   EndpointConfigSchema,
   ProviderNetworkSchema,
 } from "./schemas/schemas";
+import { NetworkIdSchema } from "./schemas/network-id";
 
 // Type definitions inferred from Valibot schemas
 export type NetworkId = InferInput<typeof NetworkIdSchema>;
