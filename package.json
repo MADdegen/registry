@@ -16,9 +16,10 @@
     "networks",
     "registry"
   ],
-  "author": "Bastien Codes",
+  "author": "bastien",
   "license": "MIT",
   "devDependencies": {
+    "dotenv": "16.6.0",
     "typescript": "^5.0.0",
     "@types/node": "^20.0.0"
   },
@@ -28,7 +29,6 @@
     "src/networks.json"
   ],
   "dependencies": {
-    "dotenv": "16.6.0",
     "valibot": "1.1.0"
   }
 }
