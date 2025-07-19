@@ -1,6 +1,6 @@
 {
   "name": "@bastiencodes/registry",
-  "version": "2.0.0",
+  "version": "0.0.1",
   "description": "A registry of blockchain providers and networks with programmatic access",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -30,5 +30,9 @@
   ],
   "dependencies": {
     "valibot": "1.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bastiencodes/registry"
   }
 }
